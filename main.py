@@ -93,8 +93,8 @@ async def handle_user_message(update: Update, context: ContextTypes.DEFAULT_TYPE
             chat_id=GROUP_ID,
             from_chat_id=user_id,
             message_id=message.message_id,
-            message_thread_id=topic_id
-        )
+            message_thread_id=topic_id) 
+        
     except Exception as e:
         logger.error(f"Ошибка при пересылке сообщения в тему {topic_id}: {e}")
 
